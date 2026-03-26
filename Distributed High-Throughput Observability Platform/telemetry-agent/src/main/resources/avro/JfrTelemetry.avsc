@@ -1,0 +1,17 @@
+{
+  "type": "record",
+  "name": "JfrTelemetry",
+  "namespace": "com.observability.telemetry",
+  "doc": "Unified JFR telemetry envelope for jdk.CPULoad and jdk.GCHeapSummary",
+  "fields": [
+    { "name": "eventName", "type": "string" },
+    { "name": "startTimeNanos", "type": "long" },
+    { "name": "endTimeNanos", "type": "long" },
+    { "name": "jvmUser", "type": [ "null", "double" ], "default": null },
+    { "name": "jvmSystem", "type": [ "null", "double" ], "default": null },
+    { "name": "machineTotal", "type": [ "null", "double" ], "default": null },
+    { "name": "gcId", "type": [ "null", "long" ], "default": null },
+    { "name": "heapUsed", "type": [ "null", "long" ], "default": null },
+    { "name": "heapCommitted", "type": [ "null", "long" ], "default": null }
+  ]
+}
